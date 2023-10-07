@@ -1,12 +1,12 @@
 <details>  
 <summary>Reference</summary>  
-<a href="https://techblog.woowahan.com/2553/">우린 Git-flow를 사용하고 있어요</a>
+<a target="_blank" href="https://techblog.woowahan.com/2553/">우린 Git-flow를 사용하고 있어요</a>
 <br/>
-<a href="https://til.younho9.dev/log/2021/2021/07/06/hello-git-flow/">hello-git-flow</a>
+<a target="_blank" href="https://til.younho9.dev/log/2021/2021/07/06/hello-git-flow/">hello-git-flow</a>
 <br/>
-<a href="https://github.com/petervanderdoes/gitflow-avh">gitflow-avh</a>
+<a target="_blank" href="https://github.com/petervanderdoes/gitflow-avh">gitflow-avh</a>
 <br/>
-<a href="https://m.blog.naver.com/adamdoha/222712473510">[Gitflow] 깃플로우 브랜치 전략</a>
+<a target="_blank" href="https://m.blog.naver.com/adamdoha/222712473510">[Gitflow] 깃플로우 브랜치 전략</a>
 
 </details>
 
@@ -98,9 +98,4 @@ Git-flow 전략은 다음과 같은 주요 구성 요소로 구성됩니다.
 ### 6. 앱 출시
 
 - 모든 QA 및 버그 수정이 완료되면 release 브랜치를 master와 develop에 merge하고 출시 태그를 추가합니다.
-
-
-# git-flow-avh 사용법
-
-## 명령어
 
