@@ -1,12 +1,12 @@
 <details>  
 <summary>Reference</summary>  
-<a target="_blank" href="https://techblog.woowahan.com/2553/">우린 Git-flow를 사용하고 있어요</a>
+<a href="https://techblog.woowahan.com/2553/" target="_blank">우린 Git-flow를 사용하고 있어요</a>
 <br/>
-<a target="_blank" href="https://til.younho9.dev/log/2021/2021/07/06/hello-git-flow/">hello-git-flow</a>
+<a href="https://til.younho9.dev/log/2021/2021/07/06/hello-git-flow/" target="_blank">hello-git-flow</a>
 <br/>
-<a target="_blank" href="https://github.com/petervanderdoes/gitflow-avh">gitflow-avh</a>
+<a href="https://github.com/petervanderdoes/gitflow-avh" target="_blank">gitflow-avh</a>
 <br/>
-<a target="_blank" href="https://m.blog.naver.com/adamdoha/222712473510">[Gitflow] 깃플로우 브랜치 전략</a>
+<a href="https://m.blog.naver.com/adamdoha/222712473510" target="_blank">[Gitflow] 깃플로우 브랜치 전략</a>
 
 </details>
 
