@@ -26,8 +26,23 @@
 Parser::parseConf
 ```
 
-5. **enum 규칙**
+7. **일반 메서드 호출**
+   - General 메서드를 호출할 때에는 해당 클래스의 인스턴스를 chaining합니다.
+```
+parse pm; pm.parserConf
+```
 
+8. **OCF(Orthodox Canonical Form) 준수**
+   - 반드시 OCF를 준수합니다.
+
+9. **추상화 인터페이스**
+   - 추상화한 인터페이스를 먼저 정의하고 클래스를 구현합니다.
+   - 예시 interface class IParser 를 먼저 정의하고 Concrete Parser를 정의.
+
+10. **this를 명시하지 않음**
+    - 객체 내부 변수나 메서드에 접근할 때  `this`를 명시하지 않습니다. 
+
+### enum
 1. **enum의 위치**:
    - 클래스의 구현에 필요한 다른 모든 것들을 `ClassName.h`에 작성하라고 명시되어 있으므로, 해당 파일에 enum을 정의합니다.
 
@@ -76,21 +91,6 @@ void SomeClass::printColor(ColorType color) {
 }
 ```
 
-7. **일반 메서드 호출**
-   - General 메서드를 호출할 때에는 해당 클래스의 인스턴스를 chaining합니다.
-```
-parse pm; pm.parserConf
-```
-
-8. **OCF(Orthodox Canonical Form) 준수**
-   - 반드시 OCF를 준수합니다.
-
-9. **추상화 인터페이스**
-   - 추상화한 인터페이스를 먼저 정의하고 클래스를 구현합니다.
-   - 예시 interface class IParser 를 먼저 정의하고 Concrete Parser를 정의.
-
-10. **this를 명시하지 않음**
-    - 객체 내부 변수나 메서드에 접근할 때  `this`를 명시하지 않습니다. 
 
 ### 코드
 1. **Early Return 사용**
