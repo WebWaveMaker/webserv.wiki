@@ -7,13 +7,19 @@ WebWaveMaker(이하 WWM) Webserv의 Commit Convention은 [Conventional Commit](h
 커밋 메시지는 다음과 같은 구조를 따릅니다:
 
 ```
-<타입>[적용 범위(선택 사항)]: <설명>
+[jira issue-key] <타입>[적용 범위(선택 사항)]: <설명>
 
 [본문(선택 사항)]
 
 [꼬리말(선택 사항)]
 ```
 
+### jira issue-key
+jira의 issue-key를 대괄호로 묶어서 tag합니다. 이후 type과 공백으로 구분합니다. 
+
+```
+[WWM-42] feat: test file add
+```
 ### 커밋 타입
 
 - `build`: build system 또는 external dependencies에 영향을 미치는 변경사항
