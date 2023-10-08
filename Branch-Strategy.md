@@ -39,10 +39,10 @@ Git-flow에는 5가지 종류의 브랜치가 존재합니다.
 ```
 jira ticket WWM-42의 feature branch를 생성할 때
 
-![image](https://github.com/WebWaveMaker/webserv/assets/89189246/7f58f2ab-270f-4cb4-82a3-66cbd9d29a86)
-
 feature/WWM-42
 ```
+
+![image](https://github.com/WebWaveMaker/webserv/assets/89189246/7f58f2ab-270f-4cb4-82a3-66cbd9d29a86)
 
 # Git-flow 기반 브랜치 전략
 
