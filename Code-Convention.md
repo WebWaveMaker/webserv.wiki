@@ -26,6 +26,56 @@
 Parser::parseConf
 ```
 
+5. **enum 규칙**
+
+1. **enum의 위치**:
+   - 클래스의 구현에 필요한 다른 모든 것들을 `ClassName.h`에 작성하라고 명시되어 있으므로, 해당 파일에 enum을 정의합니다.
+
+2. **enum의 명명 규칙**:
+   - Enum의 이름은 PascalCase를 따라야 합니다. 예: `ColorType`, `WeekDay` 
+
+3. **enum 항목의 명명 규칙**:
+   - Enum의 항목은 상수 변수의 명명 규칙을 따라야 하므로, 모든 문자를 대문자로 작성하며 단어 사이는 `_`로 구분합니다. 예: `COLOR_RED`, `DAY_MONDAY`
+
+4. **enum 값 할당**:
+   - Enum 항목에 특별한 값을 할당하는 것이 필요하지 않다면, 기본 값을 사용합니다. 필요한 경우에만 값을 명시적으로 할당합니다.
+
+5. **enum과 switch문**:
+   - Enum을 사용하여 switch문을 작성하는 경우, 가능한 모든 enum 항목을 처리해야 합니다. 이렇게 함으로써 나중에 enum 항목이 추가되면 컴파일러가 경고를 표시하여 처리되지 않은 항목을 식별할 수 있습니다.
+
+여기에 C++에서 enum을 사용하는 간단한 예제가 있습니다:
+
+```cpp
+// ClassName.h
+enum ColorType {
+    COLOR_RED,
+    COLOR_GREEN,
+    COLOR_BLUE,
+    COLOR_YELLOW
+};
+
+// ClassName.cpp (or any other implementation file)
+void SomeClass::printColor(ColorType color) {
+    switch (color) {
+        case COLOR_RED:
+            std::cout << "Red" << std::endl;
+            break;
+        case COLOR_GREEN:
+            std::cout << "Green" << std::endl;
+            break;
+        case COLOR_BLUE:
+            std::cout << "Blue" << std::endl;
+            break;
+        case COLOR_YELLOW:
+            std::cout << "Yellow" << std::endl;
+            break;
+        default:
+            std::cout << "Unknown Color" << std::endl;
+            break;
+    }
+}
+```
+
 7. **일반 메서드 호출**
    - General 메서드를 호출할 때에는 해당 클래스의 인스턴스를 chaining합니다.
 ```
