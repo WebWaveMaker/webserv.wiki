@@ -7,7 +7,8 @@
 <a href="https://github.com/petervanderdoes/gitflow-avh" target="_blank">gitflow-avh</a>
 <br/>
 <a href="https://m.blog.naver.com/adamdoha/222712473510" target="_blank">[Gitflow] 깃플로우 브랜치 전략</a>
-
+<br/>
+<a href="https://techblog.woowahan.com/2614/" target="_blank">코드리뷰 적응기(feat. 파일럿 프로젝트)</a>
 </details>
 
 # 작업을 할 때 지켜야할 서로 간의 약속
@@ -24,15 +25,22 @@
 
 Git-flow를 사용했을 때 작업을 어떻게 하는지 살펴보기 전에 먼저 Git-flow에 대해서 간단히 살펴보겠습니다.  
 Git-flow에는 5가지 종류의 브랜치가 존재합니다. 
-항상 유지되는 메인 브랜치들(master, develop)과 일정 기간 동안만 유지되는 보조 브랜치들(feature, release, hotfix)이 있습니다.
+항상 유지되는 메인 브랜치들(main, develop)과 일정 기간 동안만 유지되는 보조 브랜치들(feature, release, hotfix)이 있습니다.
 
-- master : 제품으로 출시될 수 있는 브랜치
+- main : 제품으로 출시될 수 있는 브랜치
 - develop : 다음 출시 버전을 개발하는 브랜치
 - feature : 기능을 개발하는 브랜치
 - release : 이번 출시 버전을 준비하는 브랜치
 - hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
 
 ![image](https://github.com/WebWaveMaker/webserv/assets/89189246/899d62d2-a8d8-4bce-b7e5-a5ab0a2587c8)
+
+# Git-flow + jira branch name rule
+```
+jira ticket WWM-42의 feature branch를 생성할 때
+
+feature/WWM-42
+```
 
 # Git-flow 기반 브랜치 전략
 
@@ -44,9 +52,9 @@ Git-flow에는 5가지 종류의 브랜치가 존재합니다.
 
 Git-flow 전략은 다음과 같은 주요 구성 요소로 구성됩니다.
 
-### 1. master 브랜치
+### 1. main 브랜치
 
-- master 브랜치는 제품으로 출시될 수 있는 안정적인 상태의 코드를 관리합니다.
+- main 브랜치는 제품으로 출시될 수 있는 안정적인 상태의 코드를 관리합니다.
 
 ### 2. develop 브랜치
 
@@ -66,7 +74,7 @@ Git-flow 전략은 다음과 같은 주요 구성 요소로 구성됩니다.
 ### 5. hotfix 브랜치 (선택 사항)
 
 - hotfix 브랜치는 출시 버전에서 발생한 긴급한 버그 수정을 위한 브랜치입니다.
-- master 브랜치와 develop 브랜치에 병합됩니다.
+- main 브랜치와 develop 브랜치에 병합됩니다.
 
 ## 작업 프로세스
 
