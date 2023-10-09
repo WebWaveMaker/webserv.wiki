@@ -85,7 +85,7 @@ enum ColorType {
 };
 
 // ClassName.cpp (or any other implementation file)
-void SomeClass::printColor(ColorType color) {
+void SomeClass::printColor(enum ColorType color) {
     switch (color) {
         case COLOR_RED:
             std::cout << "Red" << std::endl;
@@ -105,6 +105,8 @@ void SomeClass::printColor(ColorType color) {
     }
 }
 ```
+
+_enum에는 typedef를 사용하지 않습니다!_
 
 
 ### 코드
