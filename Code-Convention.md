@@ -1,4 +1,9 @@
 ## C++98 코드 컨벤션 가이드
+<details>
+<summary>Reference</summary>  
+<a href="https://github.com/YeonSeong-Lee/42_c_style_guide_for_team">42_c_style_guide_for_team</a>
+<a href="https://google.github.io/styleguide/cppguide.html">Google C++ Style Guide</a>
+</details>
 
 ### 클래스
 1. **클래스 명명 규칙**
@@ -42,6 +47,16 @@ parse pm; pm.parserConf
 10. **this를 명시하지 않음**
     - 객체 내부 변수나 메서드에 접근할 때  `this`를 명시하지 않습니다. 
 
+11. 메서드  오버라이딩 규칙
+	- 상속 받은 메서드를 오버라이드 할때는 항상 `virtual keyword`를 명시합니다.
+
+```cpp
+class Child: public Parent
+{
+	public:
+		virtual parentMethod();
+}
+```
 ### enum
 1. **enum의 위치**:
    - 클래스의 구현에 필요한 다른 모든 것들을 `ClassName.h`에 작성하라고 명시되어 있으므로, 해당 파일에 enum을 정의합니다.
@@ -136,9 +151,3 @@ if (42 > some) // x
 if (some < 42) // o
 	return ;
 ```
-
-<details>  
-<summary>Reference</summary>  
-<a href="https://github.com/YeonSeong-Lee/42_c_style_guide_for_team">42_c_style_guide_for_team</a>
-
-</details>
