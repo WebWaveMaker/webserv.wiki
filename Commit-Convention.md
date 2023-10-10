@@ -7,7 +7,7 @@ WebWaveMaker(이하 WWM) Webserv의 Commit Convention은 [Conventional Commit](h
 커밋 메시지는 다음과 같은 구조를 따릅니다:
 
 ```
-[jira issue-key] <타입>[적용 범위(선택 사항)]: <설명>
+[jira issue-key] <타입>(적용 범위(선택 사항)): <설명>
 
 [본문(선택 사항)]
 
