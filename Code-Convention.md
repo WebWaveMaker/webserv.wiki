@@ -44,8 +44,8 @@ parse pm; pm.parserConf
    - 추상화한 인터페이스를 먼저 정의하고 클래스를 구현합니다.
    - 예시 interface class IParser 를 먼저 정의하고 Concrete Parser를 정의.
 
-10. **this를 명시하지 않음**
-    - 객체 내부 변수나 메서드에 접근할 때  `this`를 명시하지 않습니다. 
+10. **this를 명시**
+    - 객체 내부 변수나 메서드에 접근할 때 `this`를 명시합니다. (static 변수와 함수에는 적용되지 않습니다.)
 
 11. 메서드  오버라이딩 규칙
 	- 상속 받은 메서드를 오버라이드 할때는 항상 `virtual keyword`를 명시합니다.
