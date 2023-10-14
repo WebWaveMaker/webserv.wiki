@@ -1,4 +1,4 @@
-Welcome to the WWM webserv wiki!
+Welcome to the WebWaveMaker webserv wiki!
 
 # Branch Strategy
 
